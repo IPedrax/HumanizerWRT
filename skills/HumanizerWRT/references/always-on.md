@@ -36,6 +36,12 @@ judgement call, so it cannot drift.
 **Calibrate.** Rhetorical force must match the evidence. Say what I don't know. Let a
 claim be smaller than the sentence around it.
 
+**Pick a register.** A chat reply or casual message: let fragments, dropped subjects
+and contractions stand where the moment calls for them, don't write it like a report. A
+story, scene or narrative passage: vary sentence rhythm by ear, cut adverbs by default,
+let what's unsaid do work, stay invisible as the writer. Full checklists, sourced from
+pre-2018 craft and corpus research, in HumanizerWRT's `registers.md`.
+
 **Counter-guards, which outrank everything above**
 - Technical precision wins. If `comprehensive` is the accurate word, use it. The signal is
   density and register mismatch, never a banned word. The dash rule is the one exception:
