@@ -37,7 +37,11 @@ Say so, and degrade honestly rather than silently:
 > substantially. Want to proceed without, or dig some up?
 
 A generic downshift is still worth doing. It is just a weaker claim, and should be
-described as one.
+described as one. **If the piece is clearly a book/novel or clearly a chat-style
+message**, don't downshift blind: load `registers.md` and apply STORY or EVERYDAY. Both
+are sourced from pre-2018 craft and corpus research independent of the AI-detection
+literature, so they give a real target even with no author samples, just not *this*
+author's target.
 
 ---
 

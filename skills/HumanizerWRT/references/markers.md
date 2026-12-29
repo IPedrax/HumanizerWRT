@@ -2,7 +2,8 @@
 
 The working reference. Use for **audit** (what to look for) and **rewrite** (what to
 change). Evidence and citations live in `ai-vs-human-writing.md`. This file is the
-operational distillation.
+operational distillation, and it's register-neutral: for a book/novel or a chat-style
+message with no voice profile, add `registers.md` on top of it.
 
 **The one rule that governs all five layers:** AI writing is *up-register*. Almost every
 fix is a **downshift**, and almost every fix is **subtraction**. You have far more

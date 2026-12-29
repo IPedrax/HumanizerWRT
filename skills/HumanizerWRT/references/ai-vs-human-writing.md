@@ -9,7 +9,9 @@ Reading order: §0 is the whole dossier in one page. §1 explains *why* the diff
 exist, which is what makes them predictable. §2 to §6 are the five layers of difference,
 ordered from surface to deep. §7 is what human readers actually notice. §8 to §10 are the
 traps: the places where the obvious inference is wrong, and where naive humanizing
-makes things worse.
+makes things worse. §12 steps outside the AI contrast entirely: what pre-2018 research
+says genuine literary craft and genuine everyday writing look like on their own terms,
+which is where `registers.md`'s STORY and EVERYDAY checklists come from.
 
 ---
 
@@ -702,6 +704,62 @@ Practical guardrails worth baking in:
 
 ---
 
+## 12. Human craft outside the AI contrast
+
+Everything above measures AI prose *against* human prose. This section does the opposite:
+what does pre-2018 research say genuine human writing is, on its own terms, with no
+detector or LLM anywhere in the room? Every source below predates ChatGPT by years, so
+none of it was shaped by the project of sounding human to beat anything. `registers.md`
+operationalises these findings as the STORY and EVERYDAY checklists.
+
+### 12.1 Literary craft: what accomplished authors say they do
+
+Paris Review "Art of Fiction" interviews, and the standard pre-2018 craft books (King's
+*On Writing*, Orwell's "Politics and the English Language," Strunk & White, Zinsser's
+*On Writing Well*, Le Guin's *Steering the Craft*, Leonard's ten rules, Hemingway's
+iceberg theory, Didion's "Why I Write," Dillard's *The Writing Life*) converge
+independently, across genres and decades, on five things: cut what doesn't earn its
+place; distrust adverbs and adjectives as a default, not an absolute; vary sentence
+rhythm rather than fix it short; treat omission as active craft, not a gap (Hemingway's
+iceberg); and chase invisibility, prose the reader stops noticing as prose (Leonard: "if
+it sounds like writing, I rewrite it"). All five recur in independent sources, which is
+the strongest kind of evidence craft advice can offer short of a corpus.
+
+One correction worth keeping on record: the "Chekhov glint of broken glass" quote
+commonly used to teach show-don't-tell is not authentic. Quote Investigator traces the
+popular wording to a 2002 compilation; Chekhov's actual letter described a bottle shard
+on a mill dam. Cite Hemingway's iceberg theory for this idea instead; it's both the
+better-documented and the earlier formulation (1932).
+
+### 12.2 Everyday writing: what corpus linguistics actually measured
+
+Pre-2018 corpus-linguistics research on texting, IM, email and forum writing (Crystal's
+*Txtng* and *Language and the Internet*; Baron's *Always On* and her IM study with
+Ling on SMS punctuation; Herring's CMC grammar survey; Biber's *Variation Across Speech
+and Writing*; Tagliamonte's youth-language corpus work) converges on a different, equally
+specific picture: fragments and dropped subjects/articles from keystroke economy, not
+error; coordination ("and"/"but") over subordination; contractions and speech-like
+function words at a density well above edited prose (Biber's Dimension 1, "involved"
+production); optional end-of-message punctuation (only ~29% of multi-sentence SMS texts
+in Baron & Ling's corpus carried a closing period) alongside normal internal punctuation;
+a small, habitual abbreviation set rather than invented shorthand (under 10% of words
+even for heavy texters, per Crystal); and spoken discourse markers ("so," "like,"
+"anyway," "just") that edited prose removes.
+
+### 12.3 One principle both registers share, and why it isn't the §8.1 paradox
+
+Both the literary-craft and everyday-writing research independently land on the same
+rule found already in Layer 1: people repeat the same word for the same thing, rather
+than reaching for a synonym each time. This looks like it should contradict §8.1 (AI has
+*higher* within-document lexical diversity, humans have higher *across-document*
+diversity), but it doesn't: §8.1 is about global vocabulary breadth over a whole
+document or corpus, and this is about local repetition when one specific thing gets
+named several times in one passage. A document can have a rich overall vocabulary and
+still say "said" five times in a row when "said" is the right word each time. Both
+things are true at once.
+
+---
+
 ## Bibliography
 
 Ordered by how much weight this dossier puts on them.
@@ -772,4 +830,24 @@ Ordered by how much weight this dossier puts on them.
 **Information theory**
 - Giulianelli, M. et al. (2023). *How do decoding algorithms distribute information in dialogue responses?* arXiv:2303.17006
 - Tsipidi, E. et al. (2025). *The Harmonic Structure of Information Contours.* arXiv:2506.03902
+
+**Human craft, pre-LLM baseline (§12, registers.md)**
+- *The Paris Review*, "Art of Fiction" interview series, various dates (DeLillo No. 135; Banville No. 200)
+- King, S. (2000). *On Writing: A Memoir of the Craft.* Scribner
+- Orwell, G. (1946). "Politics and the English Language." *Horizon*
+- Strunk, W.; White, E.B. (1918/1959 rev.). *The Elements of Style*
+- Zinsser, W. (1976, multiple revised eds.). *On Writing Well*
+- Le Guin, U.K. (2015). *Steering the Craft.* Mariner Books
+- Leonard, E. (2001). "Easy on the Adverbs, Exclamation Points and Especially Hooptedoodle." *The New York Times*
+- Hemingway, E. (1932). *Death in the Afternoon.* Scribner
+- Didion, J. (1976). "Why I Write." *The New York Times Magazine*
+- Dillard, A. (1989). *The Writing Life.* Harper & Row
+- Crystal, D. (2008). *Txtng: The Gr8 Db8.* Oxford University Press
+- Crystal, D. (2001). *Language and the Internet.* Cambridge University Press
+- Baron, N. (2008). *Always On: Language in an Online and Mobile World.* Oxford University Press
+- Baron, N. (2004). "See You Online: Gender Issues in College Student Use of Instant Messaging." *Journal of Language and Social Psychology* 23(4)
+- Baron, N.; Ling, R. (2011). "Necessary Smileys & Useless Periods." *Visible Language* 45(1/2)
+- Herring, S. (2012). "Grammar and Electronic Communication." In *The Encyclopedia of Applied Linguistics.* Wiley-Blackwell
+- Biber, D. (1988). *Variation Across Speech and Writing.* Cambridge University Press
+- Tagg, C. (2009). *A Corpus Linguistics Study of SMS Text Messaging.* PhD thesis, University of Birmingham (not independently retrieved; cited secondhand)
 - Meister, C. et al. (2021). *Revisiting the Uniform Information Density Hypothesis.* arXiv:2109.11635

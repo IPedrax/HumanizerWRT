@@ -12,6 +12,8 @@ description: >-
   over an LLM draft to polish. Also use when drafting anything long-form where the
   default assistant register would be wrong. Grounded in ~40 studies (PNAS, Science,
   ACL/ICML); ships a stdlib stylometry script for measurement rather than guesswork.
+  Also picks between a book/novel register and an everyday-talk register when there is
+  no author sample to profile instead.
 ---
 
 # HumanizerWRT
@@ -97,6 +99,11 @@ way. Where the author has a real draft underneath, edit that. Say which you did.
 Load `references/markers.md` before writing, and hold to it while drafting rather than
 generating-then-fixing. If voice samples exist, profile them first (§B steps 1 to 3). The
 same profile works for drafting.
+
+**No samples, and the piece is a book/novel or a chat-style message?** Load
+`references/registers.md` too, and pick STORY or EVERYDAY there before writing. It adds
+register-specific permissions and constraints on top of the list below; it doesn't
+replace them.
 
 The high-yield constraints, in rough order of payoff:
 
@@ -203,6 +210,7 @@ inside the markers registers as drift and gets overwritten at the next session s
 | File | Load when |
 |---|---|
 | `references/markers.md` | Every mode. The operational five-layer checklist. |
+| `references/registers.md` | No voice samples, and it's a book/novel or a chat-style message. STORY vs EVERYDAY. |
 | `references/voice-profile.md` | Before rewrite or full. Sample handling and failure modes. |
 | `references/always-on.md` | Source of truth for the CLAUDE.md block. Edit here, not there. |
 | `references/ai-vs-human-writing.md` | For the why, the numbers, or a citation. ~40 sources. |
